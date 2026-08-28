@@ -19,15 +19,10 @@ Everything else is a paraphrase. Figures attributed to a named person are what t
 reported; they have not been recomputed here. One of them was withdrawn by its own author
 sixteen days after publication, because of a bug in his own benchmark.
 
-A message on a chat is testimony, not a fact.
-
-If a quotation is wrong or attributed to the wrong person, open an issue. That happened once
-while writing, and the correction is in section 7.
-
 ## AI assistance
 
 Assembled with Claude Opus 5 under my supervision. The reading and the drafting are the
-model's; the decision to publish and the corrections are mine.
+model's; the review, decision to publish and the corrections are mine.
 
 ## Licence
 
