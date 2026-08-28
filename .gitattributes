@@ -1,0 +1,3 @@
+# Normalise line endings: a public repo should not depend on the config of
+# whoever clones it.
+* text=auto eol=lf
